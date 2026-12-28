@@ -49,3 +49,7 @@ Prices, the discount threshold, and the delivery rule are demo values, not a rea
 - No currency formatting, tax, or stock check.
 - Amounts use floating-point numbers, which is not safe for real money.
 - There are no automated tests yet.
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
